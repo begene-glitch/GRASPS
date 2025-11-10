@@ -9,7 +9,7 @@
         body {
             font-family: 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
             line-height: 1.7;
-            background-color: #f9f9f9; /* 약간 더 부드러운 배경색 */
+            background-color: #f9f9f9;
             color: #333;
             margin: 0;
             padding: 0;
@@ -45,6 +45,23 @@
             margin-top: 0.5rem;
             font-weight: 500;
         }
+
+        /* --- [수정된 부분] --- */
+        /* 헤더에 추가된 소개글 스타일 */
+        header .intro-text {
+            font-size: 1.1rem; /* 부제목과 동일한 크기 */
+            color: #444; /* 약간 더 진한 텍스트 */
+            font-weight: 400;
+            max-width: 750px; /* 너무 길어지지 않게 */
+            margin: 1.5rem auto 0 auto; /* 위쪽 여백 및 중앙 정렬 */
+            line-height: 1.8;
+            background-color: #f8f9fa; /* 가벼운 배경색 */
+            padding: 1rem;
+            border-radius: 8px;
+            border: 1px solid #e9ecef;
+        }
+        /* --- [여기까지 수정] --- */
+
 
         /* 섹션 공통 스타일 */
         section {
@@ -199,7 +216,11 @@
         <header>
             <h1>GRASPS 수행 평가</h1>
             <p>초등학교 4학년 적용 예시 (환경 지킴이 탐정단)</p>
-        </header>
+            
+            <p class="intro-text">
+                GRASPS 모델은 학생들에게 <strong>실제와 유사한 과제(진정성)</strong>를 부여하여 <strong>학습 동기</strong>를 높이고, 명확한 목표와 기준(명확성)을 통해 <strong>고차원적인 사고력</strong>을 길러주는 강력한 수행 평가 설계 도구입니다.
+            </p>
+            </header>
 
         <main>
             <section id="grasps-elements">
