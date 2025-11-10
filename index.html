@@ -46,19 +46,33 @@
             font-weight: 500;
         }
 
-        /* 헤더에 추가된 소개글 스타일 */
+        /* 헤더 소개글 */
         header .intro-text {
-            font-size: 1.1rem; /* 부제목과 동일한 크기 */
-            color: #444; /* 약간 더 진한 텍스트 */
+            font-size: 1.1rem; 
+            color: #444; 
             font-weight: 400;
-            max-width: 750px; /* 너무 길어지지 않게 */
-            margin: 1.5rem auto 0 auto; /* 위쪽 여백 및 중앙 정렬 */
+            max-width: 750px; 
+            margin: 1.5rem auto 0 auto; 
             line-height: 1.8;
-            background-color: #f8f9fa; /* 가벼운 배경색 */
+            background-color: #f8f9fa; 
             padding: 1rem;
             border-radius: 8px;
             border: 1px solid #e9ecef;
+            text-align: left; 
         }
+
+        /* --- [수정된 부분] --- */
+        /* 헤더 인용/출처 텍스트 */
+        header .citation-text {
+            font-size: 0.95rem; /* 약간 작게 */
+            color: #555;
+            font-style: italic; /* 인용구 스타일 */
+            max-width: 750px;
+            margin: 0.75rem auto 0 auto; /* intro-text와의 간격 */
+            padding: 0 1rem;
+            text-align: left; /* 정렬 맞춤 */
+        }
+        /* --- [여기까지 수정] --- */
 
 
         /* 섹션 공통 스타일 */
@@ -206,10 +220,14 @@
             <p>초등학교 4학년 적용 예시 (환경 지킴이 탐정단)</p>
             
             <p class="intro-text">
-                GRASPS 모델은 학생들에게 <strong>실제와 유사한 과제(진정성)</strong>를 부여하여 <strong>학습 동기</strong>를 높이고, 명확한 목표와 기준(명확성)을 통해 <strong>고차원적인 사고력</strong>을 길러주는 강력한 수행 평가 설계 도구입니다.
+                GRASPS는 '이해 중심 교육과정(UbD)'에서 강조하는 수행 평가 과제를 설계하기 위한 훌륭한 모델입니다. 이 모델은 학생들에게 실제적이고 의미 있는 맥락 속에서 학습한 내용을 적용하고 증명할 기회를 제공합니다.
+                <br>GRASPS는 각 요소의 앞 글자를 딴 약어입니다.
             </p>
-            
-        </header>
+
+            <p class="citation-text">
+                이 모델은 <strong>Grant Wiggins</strong>와 <strong>Jay McTighe</strong>가 저술한 <strong>"Understanding by Design" (ASCD, 2005)</strong>에서 제시되었습니다.
+            </p>
+            </header>
 
         <main>
             <section id="grasps-elements">
@@ -345,15 +363,15 @@
             <section id="benefits">
                 <h2>✨ GRASPS 활용의 이점</h2>
                 <ul class="benefits-list">
-                    <li><strong>진정성 (Authenticity):</strong> 학생들이 실제 세계의 문제와 유사한 맥락에서 과제를 수행하게 됩니다.</li>
-                    <li><strong>학습 동기 부여:</strong> 명확한 목표, 역할, 청중이 주어지기 때문에 학생들의 몰입도와 참여도가 높아집니다.</li>
-                    <li><strong>명확성:</strong> 학생들은 자신이 무엇을, 왜, 어떻게 해야 하는지, 그리고 어떤 기준으로 평가받는지 명확히 알 수 있습니다.</li>
-                    <li><strong>고차 사고력 증진:</strong> 단순 암기가 아닌 분석, 적용, 평가, 창조와 같은 고차원적인 사고 능력을 요구하게 됩니다.</li>
+                    <li><strong>진정성 (Authenticity):** 학생들이 실제 세계의 문제와 유사한 맥락에서 과제를 수행하게 됩니다.</li>
+                    <li><strong>학습 동기 부여:** 명확한 목표, 역할, 청중이 주어지기 때문에 학생들의 몰입도와 참여도가 높아집니다.</li>
+                    <li><strong>명확성:** 학생들은 자신이 무엇을, 왜, 어떻게 해야 하는지, 그리고 어떤 기준으로 평가받는지 명확히 알 수 있습니다.</li>
+                    <li><strong>고차 사고력 증진:** 단순 암기가 아닌 분석, 적용, 평가, 창조와 같은 고차원적인 사고 능력을 요구하게 됩니다.</li>
                 </ul>
             </section>
         </main>
 
-        </div>
+    </div>
 
     <script>
         document.addEventListener('DOMContentLoaded', function () {
